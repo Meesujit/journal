@@ -1,5 +1,12 @@
 export const projects = [
   {
+    title: "Verix",
+    tag: "ONGOING",
+    description:
+      "Grounded drug-information agent — text and live voice, both forced through a real openFDA Drug Label API lookup before answering, with inline citations and clinician escalation for risky questions. A Synthio Labs portfolio piece.",
+    href: "https://github.com/Meesujit/verix",
+  },
+  {
     title: "Anchor",
     tag: "SHIPPED",
     description:
